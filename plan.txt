@@ -1,0 +1,89 @@
+Jewellery Billing & Accounts Software: Feature Overview:
+
+1. Purchase
+Finished jewellery purchase: record items bought from suppliers with weight, purity and GST.
+Raw metal purchase: gold and silver bought by weight and purity.
+Old ornament purchase: buy old jewellery from customers and record the weight, purity and value.
+Purchase returns: return goods to suppliers with a debit note. Stock and supplier balance update automatically.
+Automatic GST: CGST + SGST or IGST is applied based on the supplier's state.
+Stock updates itself as soon as a purchase is saved.
+Purchase register with supplier-wise and date-wise views.
+For jeweller, customer purchase/transaction history can be seen for a customer
+
+2. Sales
+Ready jewellery sales: pick the item, and the bill fills in gross weight, net weight, purity and HUID details.
+Today's metal rate: set the daily gold and silver rate once, and bills calculate from it.
+Flexible making charges: per gram, as a percentage, or as a fixed amount, along with wastage and stone charges.
+Clear bill breakup: metal value, making charges, stone charges and GST are shown separately on the invoice.
+Old gold exchange: adjust a customer's old ornaments against a new purchase.
+Customised/ordered items: take an order with an advance and deliver it later against the final bill.
+Sale returns with a credit note.
+Print: A4 invoice and small thermal receipt, with your shop name and details.
+Multiple payment modes on one bill: cash, UPI, card, bank, cheque.
+
+3. Daily Expenses
+Record showroom expenses, travelling/transport, donations and any other expense heads you create.
+Choose the date, category and payment mode, with a daily total on screen.
+Daily and monthly expense reports by category.
+
+4. GST Reports
+GSTR-1 data ready for filing (sales details, HSN summary, B2B and B2C split).
+GSTR-3B summary of tax collected and tax paid.
+Sales and purchase registers for your accountant.
+Invoice-wise tax details with CGST, SGST and IGST shown separately.
+
+5. Payment
+Bill payments to suppliers, either against specific purchase bills or on account.
+Advance payments to suppliers.
+Payment vouchers with automatic numbering, ready to print.
+General expense payments.
+Supplier outstanding at a glance.
+
+6. Collection
+Bill collection from customers, full or partial.
+Advance receipts from customers (for example against an order).
+Receipt vouchers with automatic numbering, ready to print.
+Customer outstanding and ageing: see who owes how much and for how long.
+
+7. Stock
+Ready jewellery stock (showroom).
+Vault jewellery stock.
+Old jewellery stock collected from customers.
+Refurbished jewellery stock.
+Raw metal stock by weight and purity.
+Bags and boxes (packaging) stock.
+Move stock between sections, for example from vault to showroom.
+Stock reports by weight and value, item-wise and section-wise, with low-stock alerts.
+
+8. Dashboard
+Daily, weekly, monthly and yearly sales and purchases, shown by both weight and value.
+Customised orders pending and due.
+Cash book and bank book balances.
+Collections and dues (amounts to receive and to pay).
+Monthly sales chart.
+Choose which tiles you want to see and how they are arranged.
+
+9. Financial Accounts
+Ledger details for every party and account.
+Day Book: every entry of the day in one place.
+Trial Balance.
+Trading Profit & Loss account.
+Balance Sheet.
+Journal entries and contra vouchers (for example cash deposited in the bank).
+Bank reconciliation: match your books against the bank statement.
+Asset depreciation for showroom furniture, equipment and other fixed assets.
+MIS reports for owners and managers.
+Export to Tally for your accountant.
+Sales, purchases, payments and expenses post to the accounts automatically.
+
+10. Repairing Issue / Receive
+Receive an item for repair and give the customer a slip with a promised date.
+Issue to a karigar and receive it back with weight in and weight out.
+Repair status tracking: received, with karigar, ready, delivered.
+Repair bill collection, with any advance adjusted.
+Repair reports: pending, overdue and delivered repairs.
+
+Also included
+Works without internet, so billing never stops.
+Optional backup to your own Google Drive (Google Sheets), under your own login.
+Multiple users with separate logins and permissions.

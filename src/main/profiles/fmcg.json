@@ -1,0 +1,39 @@
+{
+  "key": "fmcg",
+  "labels": {
+    "item": "Item",
+    "customer": "Customer",
+    "supplier": "Supplier"
+  },
+  "features": {
+    "batches": true,
+    "expiryAlerts": true,
+    "scheduleRegister": false,
+    "freeQty": true,
+    "metalRates": false,
+    "oldGold": false
+  },
+  "defaults": {
+    "trackingMode": "batch",
+    "pricingModel": "standard",
+    "units": ["pcs", "box", "carton"]
+  },
+  "billingGrid": [
+    "item",
+    "batch",
+    "expiry",
+    "mrp",
+    "qty",
+    "free",
+    "rate",
+    "discount",
+    "tax",
+    "total"
+  ],
+  "invoiceTemplate": "wholesale-a4",
+  "customFields": [
+    { "entity": "item", "key": "case_size", "label": "Case size", "type": "number" },
+    { "entity": "party", "key": "salesman", "label": "Salesman", "type": "text" },
+    { "entity": "party", "key": "route", "label": "Route", "type": "text" }
+  ]
+}

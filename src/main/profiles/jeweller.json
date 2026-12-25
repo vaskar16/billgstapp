@@ -1,0 +1,51 @@
+{
+  "key": "jeweller",
+  "labels": {
+    "item": "Ornament",
+    "customer": "Customer",
+    "supplier": "Supplier"
+  },
+  "features": {
+    "batches": false,
+    "expiryAlerts": false,
+    "scheduleRegister": false,
+    "freeQty": false,
+    "metalRates": true,
+    "oldGold": true
+  },
+  "defaults": {
+    "trackingMode": "serial",
+    "pricingModel": "weight_based",
+    "units": ["pcs", "g"]
+  },
+  "billingGrid": [
+    "item",
+    "huid",
+    "purity",
+    "netWeight",
+    "metalValue",
+    "making",
+    "stone",
+    "tax",
+    "total"
+  ],
+  "invoiceTemplate": "jeweller-a4",
+  "customFields": [
+    {
+      "entity": "item",
+      "key": "hallmark",
+      "label": "Hallmark / HUID",
+      "type": "text",
+      "showInPrint": true
+    },
+    {
+      "entity": "item",
+      "key": "making_type",
+      "label": "Making charge type",
+      "type": "select",
+      "options": ["per gram", "percent", "fixed"]
+    },
+    { "entity": "item", "key": "wastage_bp", "label": "Wastage %", "type": "number" },
+    { "entity": "item", "key": "stone_charges", "label": "Stone charges", "type": "money" }
+  ]
+}

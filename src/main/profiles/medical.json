@@ -1,0 +1,58 @@
+{
+  "key": "medical",
+  "labels": {
+    "item": "Medicine",
+    "customer": "Retailer / Pharmacy",
+    "supplier": "Supplier"
+  },
+  "features": {
+    "batches": true,
+    "expiryAlerts": true,
+    "scheduleRegister": true,
+    "freeQty": true,
+    "metalRates": false,
+    "oldGold": false
+  },
+  "defaults": {
+    "trackingMode": "batch",
+    "pricingModel": "standard",
+    "units": ["strip", "box", "carton"]
+  },
+  "billingGrid": [
+    "item",
+    "batch",
+    "expiry",
+    "mrp",
+    "qty",
+    "free",
+    "rate",
+    "discount",
+    "tax",
+    "total"
+  ],
+  "invoiceTemplate": "wholesale-a4",
+  "customFields": [
+    {
+      "entity": "item",
+      "key": "schedule",
+      "label": "Schedule",
+      "type": "select",
+      "options": ["None", "H", "H1", "X"]
+    },
+    { "entity": "item", "key": "composition", "label": "Salt / Composition", "type": "text" },
+    {
+      "entity": "business",
+      "key": "dl_20b",
+      "label": "Drug Licence 20B",
+      "type": "text",
+      "showInPrint": true
+    },
+    {
+      "entity": "party",
+      "key": "dl_no",
+      "label": "Buyer Drug Licence",
+      "type": "text",
+      "showInPrint": true
+    }
+  ]
+}
